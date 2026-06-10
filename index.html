@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACL & Meniscus Recovery — Abdullah Patel</title>
+  <meta name="description" content="Personalised ACL + Meniscus Repair Rehabilitation Plan — Surgery 26 May 2026">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    /* ─── RESET ─────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    img { max-width: 100%; display: block; }
+
+    /* ─── DESIGN SYSTEM ─────────────────────────────────── */
+    :root {
+      --bg-base: #060810;
+      --bg-surface: #0c0e18;
+      --bg-elevated: #131628;
+      --bg-card: #181b2e;
+      --border: rgba(255,255,255,0.07);
+      --border-strong: rgba(255,255,255,0.14);
+      --text-primary: #eef0f8;
+      --text-secondary: rgba(238,240,248,0.65);
+      --text-muted: rgba(238,240,248,0.38);
+      --accent: #00d4aa;
+      --accent-glow: rgba(0,212,170,0.28);
+      --accent-muted: rgba(0,212,170,0.1);
+      --accent-2: #4f86ff;
+      --accent-2-glow: rgba(79,134,255,0.25);
+      --danger: #ff6b6b;
+      --warning: #ffb547;
+      --success: #00d4aa;
+      --phase-1: #4f86ff;
+      --phase-2: #a78bfa;
+      --phase-3: #f472b6;
+      --phase-4: #fb923c;
+      --phase-5: #00d4aa;
+      --phase-6: #facc15;
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+      --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem;
+      --text-lg: 1.125rem; --text-xl: 1.25rem; --text-2xl: 1.5rem;
+      --text-3xl: 1.875rem; --text-4xl: 2.25rem; --text-5xl: 3rem;
+      --text-6xl: 3.75rem;
+      --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px;
+      --space-5:20px; --space-6:24px; --space-8:32px; --space-10:40px;
+      --space-12:48px; --space-16:64px; --space-20:80px; --space-24:96px;
+      --radius-sm: 8px; --radius: 14px; --radius-lg: 20px; --radius-xl: 28px;
+    }
+
+    /* ─── BASE ──────────────────────────────────────────── */
+    body {
+      font-family: var(--font-body);
+      background: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.65;
+      font-size: var(--text-base);
+      overflow-x: hidden;
+    }
+    body::before {
+      content:''; position:fixed; inset:0; z-index:0; pointer-events:none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      opacity: 0.3;
+    }
+
+    /* ─── TYPOGRAPHY ─────────────────────────────────────── */
+    h1,h2,h3,h4,h5 { font-family: var(--font-display); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+    .gradient-text {
+      background: linear-gradient(135deg, #00d4aa 0%, #4f86ff 50%, #a78bfa 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .gradient-text-warm {
+      background: linear-gradient(135deg, #fb923c 0%, #facc15 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+
+    /* ─── NAV ────────────────────────────────────────────── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(6,8,16,0.8);
+      backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 var(--space-6);
+    }
+    .nav-inner {
+      max-width: 1280px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo { font-family: var(--font-display); font-weight: 800; font-size: var(--text-lg); }
+    .nav-logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: var(--space-6); list-style: none; }
+    .nav-links a { font-size: var(--text-sm); font-weight: 500; color: var(--text-secondary); text-decoration: none; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-badge {
+      background: var(--accent-muted); border: 1px solid var(--accent);
+      color: var(--accent); padding: 4px 12px; border-radius: 100px;
+      font-size: var(--text-xs); font-weight: 600; white-space: nowrap;
+    }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--text-primary); border-radius: 2px; transition: all 0.3s; }
+    .mobile-menu { display: none; flex-direction: column; background: var(--bg-surface); border-bottom: 1px solid var(--border); padding: var(--space-4) var(--space-6); gap: var(--space-4); }
+    .mobile-menu a { color: var(--text-secondary); text-decoration: none; font-weight: 500; font-size: var(--text-sm); transition: color 0.2s; }
+    .mobile-menu.open { display: flex; }
+
+    /* ─── HERO ───────────────────────────────────────────── */
+    .hero {
+      position: relative; min-height: 92vh; display: flex; align-items: center;
+      padding: var(--space-20) var(--space-6);
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0; z-index: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 10% 20%, rgba(0,212,170,0.07) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 90% 80%, rgba(79,134,255,0.09) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 50% 50%, rgba(167,139,250,0.04) 0%, transparent 70%);
+    }
+    .hero-dot-grid {
+      position: absolute; inset: 0; z-index: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+      -webkit-mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
+      mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-16); align-items: center; }
+    .hero-eyebrow { display: inline-flex; align-items: center; gap: var(--space-2); background: var(--accent-muted); border: 1px solid rgba(0,212,170,0.3); border-radius: 100px; padding: 6px 14px; margin-bottom: var(--space-5); }
+    .hero-eyebrow span { font-size: var(--text-xs); font-weight: 600; color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase; }
+    .hero-title { font-size: clamp(2.6rem, 5vw, 4.5rem); margin-bottom: var(--space-5); }
+    .hero-subtitle { font-size: var(--text-lg); color: var(--text-secondary); line-height: 1.7; max-width: 520px; margin-bottom: var(--space-8); }
+    .hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
+    .hero-stat { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--space-5); text-align: center; }
+    .hero-stat .num { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 800; color: var(--accent); }
+    .hero-stat .lbl { font-size: var(--text-xs); color: var(--text-muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 0.07em; }
+    .hero-visual { position: relative; display: flex; justify-content: center; align-items: center; }
+    .knee-diagram {
+      width: 340px; height: 340px; position: relative;
+      animation: float 5s ease-in-out infinite;
+    }
+    @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-14px)} }
+    .countdown-card {
+      background: var(--bg-card); border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg); padding: var(--space-8);
+      text-align: center; min-width: 260px;
+    }
+    .countdown-label { font-size: var(--text-sm); color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-3); }
+    .countdown-days { font-family: var(--font-display); font-size: 5rem; font-weight: 800; line-height: 1; }
+    .countdown-sub { font-size: var(--text-sm); color: var(--text-secondary); margin-top: var(--space-3); }
+    .surgery-date-chip {
+      display: inline-block; background: rgba(79,134,255,0.1); border: 1px solid rgba(79,134,255,0.35);
+      border-radius: 100px; padding: 8px 18px; font-size: var(--text-sm); color: #93b4ff;
+      margin-top: var(--space-5); font-weight: 600;
+    }
+    .pulse-ring {
+      position: absolute; inset: -20px; border-radius: 50%;
+      border: 2px solid rgba(0,212,170,0.2);
+      animation: pulse-ring 2.5s ease-out infinite;
+    }
+    @keyframes pulse-ring { 0%{transform:scale(0.8);opacity:1} 100%{transform:scale(1.3);opacity:0} }
+
+    /* ─── SECTION BASE ───────────────────────────────────── */
+    section { padding: clamp(60px, 8vw, 110px) var(--space-6); position: relative; }
+    .container { max-width: 1280px; margin: 0 auto; }
+    .section-label { font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: var(--space-3); }
+    .section-title { font-size: clamp(1.8rem, 3.5vw, 2.8rem); margin-bottom: var(--space-4); }
+    .section-sub { font-size: var(--text-lg); color: var(--text-secondary); max-width: 640px; line-height: 1.7; margin-bottom: var(--space-12); }
+    .divider { height: 1px; background: var(--border); margin: 0; }
+
+    /* ─── IMPORTANT NOTICE ───────────────────────────────── */
+    .notice {
+      background: rgba(255,107,107,0.07); border: 1px solid rgba(255,107,107,0.3);
+      border-radius: var(--radius); padding: var(--space-5) var(--space-6);
+      display: flex; gap: var(--space-4); align-items: flex-start;
+      margin-bottom: var(--space-12);
+    }
+    .notice-icon { font-size: 1.5rem; flex-shrink: 0; margin-top: 2px; }
+    .notice-text { font-size: var(--text-sm); color: rgba(255,200,200,0.9); line-height: 1.7; }
+    .notice-text strong { color: #ffaaaa; }
+
+    /* ─── TIMELINE / PHASES ──────────────────────────────── */
+    .phases-grid { display: flex; flex-direction: column; gap: var(--space-6); }
+    .phase-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); overflow: hidden;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .phase-card:hover { border-color: var(--border-strong); box-shadow: 0 8px 40px rgba(0,0,0,0.3); }
+    .phase-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: var(--space-6) var(--space-8); cursor: pointer; gap: var(--space-4);
+      user-select: none;
+    }
+    .phase-header:hover { background: rgba(255,255,255,0.02); }
+    .phase-badge {
+      display: flex; align-items: center; gap: var(--space-3);
+      font-family: var(--font-display); font-weight: 700;
+    }
+    .phase-dot { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; box-shadow: 0 0 10px currentColor; }
+    .phase-title-wrap {}
+    .phase-num { font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); }
+    .phase-name { font-size: var(--text-xl); }
+    .phase-duration {
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      border-radius: 100px; padding: 6px 16px;
+      font-size: var(--text-sm); font-weight: 600; color: var(--text-secondary); white-space: nowrap;
+    }
+    .phase-chevron { font-size: 1.2rem; transition: transform 0.35s cubic-bezier(0.16,1,0.3,1); color: var(--text-muted); flex-shrink:0; }
+    .phase-card.open .phase-chevron { transform: rotate(180deg); }
+    .phase-body { display: none; padding: 0 var(--space-8) var(--space-8); }
+    .phase-card.open .phase-body { display: block; }
+    .phase-goals { margin-bottom: var(--space-8); }
+    .phase-goals h4 { font-size: var(--text-sm); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: var(--space-4); }
+    .goals-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--space-3); }
+    .goal-chip {
+      display: flex; align-items: center; gap: var(--space-2);
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: var(--space-3) var(--space-4);
+      font-size: var(--text-sm); color: var(--text-secondary);
+    }
+    .goal-chip .chk { color: var(--accent); font-size: 0.9rem; flex-shrink: 0; }
+    .exercises-section h4 { font-size: var(--text-sm); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: var(--space-5); }
+    .exercises-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--space-5); }
+    .exercise-card {
+      background: var(--bg-surface); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden;
+      transition: all 0.2s cubic-bezier(0.16,1,0.3,1);
+    }
+    .exercise-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.35); border-color: var(--border-strong); }
+    .exercise-img {
+      width: 100%; height: 180px; object-fit: cover;
+      background: var(--bg-elevated);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3.5rem; position: relative; overflow: hidden;
+    }
+    .exercise-img img { width:100%; height:100%; object-fit:cover; }
+    .exercise-img .placeholder {
+      width:100%; height:100%; display:flex; align-items:center; justify-content:center;
+      flex-direction:column; gap:8px;
+      background: linear-gradient(135deg, var(--bg-elevated) 0%, var(--bg-card) 100%);
+    }
+    .exercise-img .placeholder-icon { font-size:3rem; }
+    .exercise-img .placeholder-label { font-size:var(--text-xs); color:var(--text-muted); font-weight:600; letter-spacing:0.08em; text-transform:uppercase; }
+    .exercise-content { padding: var(--space-5); }
+    .exercise-name { font-family: var(--font-display); font-size: var(--text-base); font-weight: 700; margin-bottom: var(--space-2); }
+    .exercise-sets {
+      display: inline-block; background: var(--accent-muted); border: 1px solid rgba(0,212,170,0.2);
+      border-radius: 100px; padding: 2px 10px; font-size: var(--text-xs); font-weight: 600; color: var(--accent);
+      margin-bottom: var(--space-3);
+    }
+    .exercise-desc { font-size: var(--text-sm); color: var(--text-secondary); line-height: 1.65; }
+    .exercise-warning {
+      margin-top: var(--space-3); font-size: var(--text-xs); color: #ffb547;
+      display: flex; align-items: center; gap: var(--space-1);
+    }
+    .phase-notes {
+      margin-top: var(--space-8); background: var(--bg-elevated); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: var(--space-5) var(--space-6);
+    }
+    .phase-notes h4 { font-size: var(--text-sm); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: var(--space-4); }
+    .phase-notes ul { list-style: none; display: flex; flex-direction: column; gap: var(--space-2); }
+    .phase-notes ul li { font-size: var(--text-sm); color: var(--text-secondary); display: flex; gap: var(--space-2); }
+    .phase-notes ul li::before { content: '→'; color: var(--accent); flex-shrink: 0; }
+
+    /* ─── PROGRESS TIMELINE ──────────────────────────────── */
+    .timeline-visual { display: flex; flex-direction: column; gap: 0; }
+    .timeline-item { display: flex; gap: var(--space-6); align-items: flex-start; }
+    .timeline-left { display: flex; flex-direction: column; align-items: center; gap: 0; flex-shrink: 0; }
+    .t-circle { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; font-weight: 700; font-family: var(--font-display); flex-shrink: 0; }
+    .t-line { width: 2px; flex: 1; min-height: 40px; background: var(--border); }
+    .timeline-item:last-child .t-line { display: none; }
+    .timeline-content { padding-bottom: var(--space-8); flex: 1; }
+    .t-month { font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: var(--space-1); }
+    .t-event { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; margin-bottom: var(--space-2); }
+    .t-desc { font-size: var(--text-sm); color: var(--text-secondary); line-height: 1.7; }
+    .milestones-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--space-4); }
+    .milestone-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: var(--space-5);
+      display: flex; gap: var(--space-4); align-items: flex-start;
+      transition: all 0.2s;
+    }
+    .milestone-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .milestone-icon { font-size: 1.8rem; flex-shrink: 0; }
+    .milestone-week { font-size: var(--text-xs); color: var(--text-muted); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; }
+    .milestone-event { font-family: var(--font-display); font-size: var(--text-base); font-weight: 700; }
+
+    /* ─── DIET PLAN ──────────────────────────────────────── */
+    .diet-section { background: var(--bg-surface); }
+    .macro-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); margin-bottom: var(--space-12); }
+    .macro-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: var(--space-6); text-align: center;
+    }
+    .macro-icon { font-size: 2rem; margin-bottom: var(--space-3); }
+    .macro-name { font-size: var(--text-sm); color: var(--text-muted); font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-2); }
+    .macro-amount { font-family: var(--font-display); font-size: var(--text-3xl); font-weight: 800; margin-bottom: var(--space-2); }
+    .macro-note { font-size: var(--text-xs); color: var(--text-muted); line-height: 1.6; }
+    .meals-timeline { display: flex; flex-direction: column; gap: var(--space-4); }
+    .meal-row {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: var(--space-5) var(--space-6);
+      display: grid; grid-template-columns: 80px 1fr 1fr auto;
+      gap: var(--space-6); align-items: center;
+      transition: all 0.2s;
+    }
+    .meal-row:hover { border-color: var(--border-strong); }
+    .meal-time { font-family: var(--font-display); font-size: var(--text-sm); font-weight: 700; color: var(--accent); }
+    .meal-name { font-weight: 600; font-size: var(--text-base); }
+    .meal-desc { font-size: var(--text-sm); color: var(--text-secondary); }
+    .meal-cal { font-family: var(--font-display); font-size: var(--text-sm); font-weight: 700; color: var(--text-muted); white-space: nowrap; }
+    .supplements-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--space-4); margin-top: var(--space-8); }
+    .supp-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: var(--space-5);
+    }
+    .supp-icon { font-size: 1.5rem; margin-bottom: var(--space-3); }
+    .supp-name { font-family: var(--font-display); font-weight: 700; font-size: var(--text-base); margin-bottom: var(--space-1); }
+    .supp-dose { font-size: var(--text-sm); color: var(--accent); font-weight: 600; margin-bottom: var(--space-2); }
+    .supp-why { font-size: var(--text-sm); color: var(--text-secondary); line-height: 1.6; }
+    .foods-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--space-4); margin-top: var(--space-8); }
+    .food-cat {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: var(--space-5);
+    }
+    .food-cat-title { font-family: var(--font-display); font-size: var(--text-sm); font-weight: 700; margin-bottom: var(--space-3); display: flex; align-items: center; gap: var(--space-2); }
+    .food-cat ul { list-style: none; display: flex; flex-direction: column; gap: var(--space-1); }
+    .food-cat ul li { font-size: var(--text-sm); color: var(--text-secondary); display: flex; gap: var(--space-2); }
+    .food-cat ul li::before { content: '•'; color: var(--accent); flex-shrink:0; }
+
+    /* ─── PRECAUTIONS ─────────────────────────────────────── */
+    .precautions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5); }
+    .prec-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: var(--space-6);
+    }
+    .prec-card.danger { border-color: rgba(255,107,107,0.25); background: rgba(255,107,107,0.04); }
+    .prec-card.safe { border-color: rgba(0,212,170,0.25); background: rgba(0,212,170,0.04); }
+    .prec-head { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; margin-bottom: var(--space-4); display: flex; align-items: center; gap: var(--space-3); }
+    .prec-head .ico { font-size: 1.4rem; }
+    .prec-list { list-style: none; display: flex; flex-direction: column; gap: var(--space-2); }
+    .prec-list li { font-size: var(--text-sm); color: var(--text-secondary); display: flex; gap: var(--space-2); }
+    .prec-list.no li::before { content: '✗'; color: var(--danger); font-weight: 700; flex-shrink: 0; }
+    .prec-list.yes li::before { content: '✓'; color: var(--accent); font-weight: 700; flex-shrink: 0; }
+
+    /* ─── RETURN TO SPORT ─────────────────────────────────── */
+    .rts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--space-5); }
+    .rts-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: var(--space-6);
+      transition: all 0.2s;
+    }
+    .rts-card:hover { border-color: var(--border-strong); transform: translateY(-3px); }
+    .rts-icon { font-size: 2rem; margin-bottom: var(--space-4); }
+    .rts-title { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; margin-bottom: var(--space-3); }
+    .rts-criteria { list-style: none; display: flex; flex-direction: column; gap: var(--space-2); }
+    .rts-criteria li { font-size: var(--text-sm); color: var(--text-secondary); display: flex; gap: var(--space-2); align-items: flex-start; }
+    .rts-criteria li::before { content: '→'; color: var(--accent-2); flex-shrink: 0; margin-top: 1px; }
+
+    /* ─── FOOTER ──────────────────────────────────────────── */
+    footer {
+      background: var(--bg-surface); border-top: 1px solid var(--border);
+      padding: var(--space-12) var(--space-6); text-align: center;
+    }
+    footer p { color: var(--text-muted); font-size: var(--text-sm); line-height: 1.7; }
+    footer strong { color: var(--text-secondary); }
+
+    /* ─── REVEAL ANIMATIONS ───────────────────────────────── */
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1); }
+    .reveal.visible { opacity: 1; transform: none; }
+    .reveal:nth-child(2) { transition-delay: 0.08s; }
+    .reveal:nth-child(3) { transition-delay: 0.16s; }
+    .reveal:nth-child(4) { transition-delay: 0.24s; }
+    .reveal:nth-child(5) { transition-delay: 0.32s; }
+
+    /* ─── RESPONSIVE ──────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-visual { margin-top: var(--space-8); }
+      .macro-grid { grid-template-columns: 1fr 1fr; }
+      .precautions-grid { grid-template-columns: 1fr; }
+      .meal-row { grid-template-columns: 60px 1fr; grid-template-rows: auto auto; }
+      .meal-desc { display: none; }
+      .meal-cal { grid-column: 2; }
+    }
+    @media (max-width: 640px) {
+      .nav-links, .nav-badge { display: none; }
+      .hamburger { display: flex; }
+      .hero { min-height: auto; padding-top: var(--space-12); }
+      .hero-stats { grid-template-columns: 1fr 1fr 1fr; }
+      .hero-stat .num { font-size: var(--text-xl); }
+      .macro-grid { grid-template-columns: 1fr; }
+      .phase-header { padding: var(--space-5) var(--space-5); }
+      .phase-body { padding: 0 var(--space-5) var(--space-6); }
+      .exercises-grid { grid-template-columns: 1fr; }
+      .meal-row { grid-template-columns: 1fr; }
+      .meal-time { font-size: var(--text-base); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">AP <span>Rehab</span></div>
+    <ul class="nav-links">
+      <li><a href="#phases">Phases</a></li>
+      <li><a href="#milestones">Timeline</a></li>
+      <li><a href="#diet">Diet Plan</a></li>
+      <li><a href="#precautions">Do's & Don'ts</a></li>
+      <li><a href="#rts">Return to Sport</a></li>
+    </ul>
+    <div class="nav-badge">Surgery: 26 May 2026 ✓ Done</div>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#phases" onclick="toggleMenu()">Phases</a>
+    <a href="#milestones" onclick="toggleMenu()">Timeline</a>
+    <a href="#diet" onclick="toggleMenu()">Diet Plan</a>
+    <a href="#precautions" onclick="toggleMenu()">Do's & Don'ts</a>
+    <a href="#rts" onclick="toggleMenu()">Return to Sport</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-dot-grid"></div>
+  <div class="hero-inner container">
+    <div class="hero-left">
+      <div class="hero-eyebrow"><span>⚽ Semi-Pro Footballer · ACL + Meniscus Repair</span></div>
+      <h1 class="hero-title">
+        Your Road Back to the <span class="gradient-text">Pitch</span>
+      </h1>
+      <p class="hero-subtitle">
+        A personalised ACL reconstruction + meniscus repair rehabilitation programme built for Abdullah — 49 kg, 170 cm, with one goal: returning to semi-professional football stronger than before.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="num">9–12</div><div class="lbl">Months to RTS</div></div>
+        <div class="hero-stat"><div class="num">6</div><div class="lbl">Rehab Phases</div></div>
+        <div class="hero-stat"><div class="num">100%</div><div class="lbl">Target Rate</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div style="position:relative;">
+        <div class="pulse-ring" style="animation-delay:0s;"></div>
+        <div class="pulse-ring" style="animation-delay:1.2s;"></div>
+        <div class="countdown-card">
+          <div class="countdown-label">Days Post-Surgery</div>
+          <div class="countdown-days gradient-text" id="daysCount">15</div>
+          <div class="countdown-sub">Surgery was <strong>26 May 2026</strong></div>
+          <div class="surgery-date-chip">📍 Currently in Phase 1 → 2</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="divider"></div>
+
+<!-- PRE-SURGERY PREP -->
+<section style="padding: var(--space-12) var(--space-6);">
+  <div class="container">
+    <div class="notice">
+      <div class="notice-icon">⚠️</div>
+      <div class="notice-text">
+        <strong>Medical Disclaimer:</strong> This plan is based on current evidence-based protocols from the EU-US Meniscus Consensus 2024, Brigham & Women's Hospital, and OSU Sports Medicine. It is personalised to your body (49 kg / 170 cm) and injury type (ACL + Meniscus Repair). Always follow your surgeon's and physiotherapist's specific instructions — they supersede anything here. Never push through sharp pain. <strong>The meniscus repair requires a more conservative approach than ACL-only protocols — especially for weight bearing and flexion in the first 6 weeks.</strong>
+      </div>
+    </div>
+    <!-- WHERE YOU ARE NOW BOX -->
+    <div style="background:var(--bg-card);border:1px solid rgba(0,212,170,0.35);border-radius:var(--radius-lg);padding:var(--space-8);margin-bottom:var(--space-8);">
+      <div class="section-label" style="color:var(--accent);">📍 Where You Are Right Now — Day 15 Post-Surgery</div>
+      <h3 style="font-size:var(--text-2xl);margin-bottom:var(--space-4);">You're Transitioning: Phase 1 → Phase 2</h3>
+      <p style="color:var(--text-secondary);margin-bottom:var(--space-6);line-height:1.7;">Surgery was <strong style="color:var(--accent);">26 May 2026</strong> — you're now 15 days post-op. This is a critical window. By now you should have full knee extension (0°) and be working toward 90° flexion. Your brace should still be locked in extension for all walking, and you're on touch-down weight bearing with crutches. The priority right now is swelling control, quad activation, and protecting the meniscus repair.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--space-4);">
+        <div style="background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-4);">
+          <div style="font-size:1.3rem;margin-bottom:var(--space-2);">✅</div>
+          <div style="font-family:var(--font-display);font-weight:700;margin-bottom:4px;">Should have achieved</div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);line-height:1.7;">Full knee extension (0°), minimal resting swelling, quad activation without extension lag, dry wound site, sleeping with brace in extension.</div>
+        </div>
+        <div style="background:var(--bg-elevated);border:1px solid rgba(0,212,170,0.2);border-radius:var(--radius);padding:var(--space-4);">
+          <div style="font-size:1.3rem;margin-bottom:var(--space-2);">🎯</div>
+          <div style="font-family:var(--font-display);font-weight:700;margin-bottom:4px;">Working toward now</div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);line-height:1.7;">Flexion to 90°, reducing swelling further, building quad control, patellar mobilisation daily, tolerating touch-down weight bearing comfortably.</div>
+        </div>
+        <div style="background:var(--bg-elevated);border:1px solid rgba(255,181,71,0.2);border-radius:var(--radius);padding:var(--space-4);">
+          <div style="font-size:1.3rem;margin-bottom:var(--space-2);">⚠️</div>
+          <div style="font-family:var(--font-display);font-weight:700;margin-bottom:4px;">Still forbidden at Day 15</div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);line-height:1.7;">No full weight bearing yet (4-week meniscus protection), no flexion past 90°, no hamstring curls (wait until Week 12), no resisted knee flexion.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="divider"></div>
+
+<!-- PHASES -->
+<section id="phases">
+  <div class="container">
+    <div class="section-label">Post-Operative Rehabilitation</div>
+    <h2 class="section-title">The 6-Phase <span class="gradient-text">Recovery Protocol</span></h2>
+    <p class="section-sub">Based on the 2024 EU-US Meniscus Consensus and OSU/Brigham & Women's ACL Hamstring Autograft Protocol. Each phase is criterion-based — you progress when you meet the goals, not just by time alone.</p>
+
+    <div class="phases-grid">
+
+      <!-- PHASE 1 -->
+      <div class="phase-card open" id="p1">
+        <div class="phase-header" onclick="togglePhase('p1')">
+          <div class="phase-badge">
+            <div class="phase-dot" style="color:var(--phase-1);background:var(--phase-1);"></div>
+            <div class="phase-title-wrap">
+              <div class="phase-num">Phase 01</div>
+              <div class="phase-name" style="color:var(--phase-1);">Protection & Inflammation Control</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-4);">
+            <div class="phase-duration">Week 0–2 (26 May – 9 Jun) ← YOU ARE HERE</div>
+            <div class="phase-chevron">▾</div>
+          </div>
+        </div>
+        <div class="phase-body">
+          <div class="phase-goals">
+            <h4>Phase Goals</h4>
+            <div class="goals-grid">
+              <div class="goal-chip"><span class="chk">✓</span>Control swelling & pain</div>
+              <div class="goal-chip"><span class="chk">✓</span>Full knee extension (0°)</div>
+              <div class="goal-chip"><span class="chk">✓</span>Flexion to 90° by week 2</div>
+              <div class="goal-chip"><span class="chk">✓</span>Quad activation (no lag)</div>
+              <div class="goal-chip"><span class="chk">✓</span>Touch-down weight bearing</div>
+              <div class="goal-chip"><span class="chk">✓</span>Protect meniscus repair</div>
+            </div>
+          </div>
+          <div class="exercises-section">
+            <h4>Exercises</h4>
+            <div class="exercises-grid">
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">❄️</div><div class="placeholder-label">RICE Protocol</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Ice & Elevation</div>
+                  <div class="exercise-sets">6–8×/day · 15–20 min</div>
+                  <div class="exercise-desc">Elevate the leg above heart level whenever resting. Apply ice wrapped in a cloth for 15–20 minutes. Never apply ice directly to skin. This is your most important tool in weeks 1–2 for controlling swelling and pain, which unlocks faster progression.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">👣</div><div class="placeholder-label">Ankle Pumps</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Ankle Pumps</div>
+                  <div class="exercise-sets">10–15 reps every hour</div>
+                  <div class="exercise-desc">Flex and point your foot repeatedly while lying down. This activates the calf muscle pump, which pushes blood back up the leg, reducing swelling and preventing blood clots (DVT). Do these constantly throughout the day while you're resting.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🦵</div><div class="placeholder-label">Quad Sets</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Quad Sets (Isometric)</div>
+                  <div class="exercise-sets">3 × 15 · 2×/day</div>
+                  <div class="exercise-desc">Lie flat with leg straight. Tighten the quad by pressing the back of the knee toward the floor. Hold for 5–10 seconds. This is the single most important exercise in Phase 1 — quad shutdown occurs rapidly post-surgery and must be reversed immediately.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">📐</div><div class="placeholder-label">Terminal Knee Extension</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Heel Props / Prone Hang</div>
+                  <div class="exercise-sets">3–4×/day · 10–15 min</div>
+                  <div class="exercise-desc">Place a rolled towel under your heel (not under the knee) to allow gravity to gently extend the knee to 0°. Full extension is critical — losing it causes long-term problems. Also try lying face-down with the leg hanging off the bed to regain extension passively.</div>
+                  <div class="exercise-warning">⚠️ Priority #1 — Loss of extension is the most common early complication</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🏋️</div><div class="placeholder-label">Straight Leg Raise</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Straight Leg Raises (4-way)</div>
+                  <div class="exercise-sets">3 × 10–12 · 2×/day</div>
+                  <div class="exercise-desc">Keeping the knee straight and quad tight, raise the leg to 45° — front, side, back, and across. This builds quad and hip strength without loading the knee joint. Start with no weight; add 0.5 kg increments as tolerated over weeks 1–2.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">📏</div><div class="placeholder-label">Patella Mobilisation</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Patellar Mobilisation</div>
+                  <div class="exercise-sets">5–10 min · Daily</div>
+                  <div class="exercise-desc">With the quad relaxed, use your thumbs to gently push the kneecap up, down, left, and right. This prevents scar tissue from binding the patella and maintains normal knee mechanics. Critical after hamstring autograft. Do NOT skip this.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="phase-notes">
+            <h4>⚠️ Meniscus Repair Specific Rules — Phase 1</h4>
+            <ul>
+              <li>Brace locked in full extension for all walking for the first 4 weeks</li>
+              <li>Touch-down weight bearing only (25%) with crutches for 4 weeks</li>
+              <li>No forced flexion beyond 90° until week 5–6 (meniscus healing)</li>
+              <li>No resisted hamstring curls for 12 weeks (hamstring autograft donor site)</li>
+              <li>No active resisted knee flexion — passive range of motion only</li>
+              <li>Sleep with brace in full extension for first 2 weeks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHASE 2 -->
+      <div class="phase-card" id="p2">
+        <div class="phase-header" onclick="togglePhase('p2')">
+          <div class="phase-badge">
+            <div class="phase-dot" style="color:var(--phase-2);background:var(--phase-2);"></div>
+            <div class="phase-title-wrap">
+              <div class="phase-num">Phase 02</div>
+              <div class="phase-name" style="color:var(--phase-2);">Range of Motion & Early Strengthening</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-4);">
+            <div class="phase-duration">Week 2–6 (9 Jun – 7 Jul)</div>
+            <div class="phase-chevron">▾</div>
+          </div>
+        </div>
+        <div class="phase-body">
+          <div class="phase-goals">
+            <h4>Phase Goals</h4>
+            <div class="goals-grid">
+              <div class="goal-chip"><span class="chk">✓</span>Full ROM 0–110° by week 4</div>
+              <div class="goal-chip"><span class="chk">✓</span>Full weight bearing by week 4</div>
+              <div class="goal-chip"><span class="chk">✓</span>Normal gait pattern</div>
+              <div class="goal-chip"><span class="chk">✓</span>Step-ups pain-free</div>
+              <div class="goal-chip"><span class="chk">✓</span>Wean off crutches</div>
+              <div class="goal-chip"><span class="chk">✓</span>Single leg stance 30 sec</div>
+            </div>
+          </div>
+          <div class="exercises-section">
+            <h4>Exercises</h4>
+            <div class="exercises-grid">
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🚴</div><div class="placeholder-label">Stationary Bike</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Stationary Bike (Low Resistance)</div>
+                  <div class="exercise-sets">15–20 min · Daily from wk 4</div>
+                  <div class="exercise-desc">Begin once flexion reaches 100–110°. Raise seat high initially (less knee bend). Gradually lower seat as ROM improves. No resistance for first 2 weeks on bike. This is your best early aerobic tool and also helps restore knee flexion gently.</div>
+                  <div class="exercise-warning">⚠️ Start at week 4 only after surgeon/physio clearance</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🧱</div><div class="placeholder-label">Wall Sits</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Wall Sit (Mini Squat)</div>
+                  <div class="exercise-sets">3 × 20–30 sec · 2×/day</div>
+                  <div class="exercise-desc">Stand with back against wall, slide down until thighs are at 45–60° angle (not past 90°). Hold the position. This is closed-chain quad strengthening — safe for both ACL graft and meniscus. Progress hold time gradually. Critical for VMO and overall quad strength.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🪜</div><div class="placeholder-label">Step-Ups</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Step-Ups (Anterior)</div>
+                  <div class="exercise-sets">3 × 12–15 · 2×/day</div>
+                  <div class="exercise-desc">Start with a 10 cm step. Slowly step up with the operated leg, bring the other foot up, then step down slowly (3-second eccentric). The eccentric (lowering) phase is the most important for quad activation. Progress to higher steps over 4 weeks as strength improves.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">⚖️</div><div class="placeholder-label">Balance Board</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Single Leg Balance</div>
+                  <div class="exercise-sets">3 × 30 sec · 2×/day</div>
+                  <div class="exercise-desc">Stand on the operated leg on a flat floor. Slightly bend the knee (5–10°). Focus on a fixed point. Progress from eyes open to eyes closed as you improve. This retrains proprioception — your brain's ability to sense joint position, which is disrupted after ACL surgery.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🍑</div><div class="placeholder-label">Glute Bridge</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Single-Leg Glute Bridge</div>
+                  <div class="exercise-sets">3 × 12 · Daily</div>
+                  <div class="exercise-desc">Lie on back, one foot flat, other leg raised. Drive through the heel, lift hips to a straight line, squeeze glutes at top. Hold 2 seconds. This builds the posterior chain without knee stress. At 49 kg you can progress to banded resistance by week 5.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🦵</div><div class="placeholder-label">Calf Raises</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Double Leg Calf Raises</div>
+                  <div class="exercise-sets">3 × 20 · Daily</div>
+                  <div class="exercise-desc">Stand at a step edge, rise onto your toes, lower slowly (3 seconds). Builds calf strength, improves ankle proprioception, and supports overall lower limb function. Progress to single-leg as strength develops. Important for running mechanics later.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="phase-notes">
+            <h4>Important Notes — Phase 2</h4>
+            <ul>
+              <li>Wean off crutches progressively when you can walk with a normal gait — typically weeks 4–6</li>
+              <li>Brace unlocked at week 4 for walking once weight bearing is tolerated</li>
+              <li>Pool walking/aqua therapy excellent if available from week 4</li>
+              <li>No hamstring curls until week 12 (hamstring graft protection)</li>
+              <li>Flexion: maximum 90° until week 5 (posterior horn meniscus protection)</li>
+              <li>Monitor for swelling after exercise — ice after every session</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHASE 3 -->
+      <div class="phase-card" id="p3">
+        <div class="phase-header" onclick="togglePhase('p3')">
+          <div class="phase-badge">
+            <div class="phase-dot" style="color:var(--phase-3);background:var(--phase-3);"></div>
+            <div class="phase-title-wrap">
+              <div class="phase-num">Phase 03</div>
+              <div class="phase-name" style="color:var(--phase-3);">Strength & Neuromuscular Control</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-4);">
+            <div class="phase-duration">Week 6–12 (7 Jul – 18 Aug)</div>
+            <div class="phase-chevron">▾</div>
+          </div>
+        </div>
+        <div class="phase-body">
+          <div class="phase-goals">
+            <h4>Phase Goals</h4>
+            <div class="goals-grid">
+              <div class="goal-chip"><span class="chk">✓</span>Full pain-free ROM (0–130°+)</div>
+              <div class="goal-chip"><span class="chk">✓</span>Quad symmetry >60% LSI</div>
+              <div class="goal-chip"><span class="chk">✓</span>Single leg squat 15 reps</div>
+              <div class="goal-chip"><span class="chk">✓</span>Straight-line jog (week 12)</div>
+              <div class="goal-chip"><span class="chk">✓</span>No joint line tenderness</div>
+              <div class="goal-chip"><span class="chk">✓</span>Balance on unstable surface</div>
+            </div>
+          </div>
+          <div class="exercises-section">
+            <h4>Exercises</h4>
+            <div class="exercises-grid">
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🏋️</div><div class="placeholder-label">Leg Press</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Leg Press (Double → Single)</div>
+                  <div class="exercise-sets">4 × 12 · 3×/week</div>
+                  <div class="exercise-desc">Start with double-leg leg press at 90° range. Progress to single-leg leg press by week 10. At 49 kg, start with 20–30 kg load and progress by 5 kg weekly. Focus on slow, controlled lowering (3 seconds down). Key exercise for building quad mass lost post-surgery.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🦵</div><div class="placeholder-label">Hamstring Curl</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Hamstring Curl (Week 12+)</div>
+                  <div class="exercise-sets">3 × 12 · 2×/week</div>
+                  <div class="exercise-desc">Begin ONLY at week 12 (hamstring autograft donor site protection). Start with prone hamstring curls using light resistance band or 2 kg. Increase load slowly over 4–6 weeks. This is the most commonly rushed exercise — be patient. The graft is harvested from your hamstring.</div>
+                  <div class="exercise-warning">⚠️ Do NOT start before week 12 — hamstring graft site must heal</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🏔️</div><div class="placeholder-label">Bulgarian Split Squat</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Bulgarian Split Squat</div>
+                  <div class="exercise-sets">3 × 10 each · 2×/week</div>
+                  <div class="exercise-desc">Back foot on a bench, front foot forward. Lower the back knee toward the floor. Control the descent (3 seconds). At 49 kg you'll manage bodyweight first, adding dumbbells by week 10. Builds single-leg quad and glute strength essential for football mechanics.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🏄</div><div class="placeholder-label">BOSU Balance</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">BOSU / Balance Board Training</div>
+                  <div class="exercise-sets">3 × 45–60 sec · Daily</div>
+                  <div class="exercise-desc">Single-leg balance on BOSU ball, wobble board, or foam pad. Add perturbation challenges: eyes closed, ball toss, reaching exercises. This retrains the neuromuscular system critical for ACL re-injury prevention. Footballer-specific: add ball kicks while balancing by week 10.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🏊</div><div class="placeholder-label">Pool Running</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Aqua Jogging / Pool Running</div>
+                  <div class="exercise-sets">20–30 min · 3×/week</div>
+                  <div class="exercise-desc">Run in chest-deep water to simulate running mechanics with zero impact. Begin at week 8. Use an aqua belt if available. This maintains cardiovascular fitness critical for football and trains your running pattern before land running begins. Best pre-running conditioning tool available.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">⬅️➡️</div><div class="placeholder-label">Lateral Band Walks</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Lateral Band Walks</div>
+                  <div class="exercise-sets">3 × 20 steps each direction</div>
+                  <div class="exercise-desc">Place a resistance band just above the knees. Stand in a slight squat position. Step sideways, maintaining tension in the band. Keeps hips level and feet pointed forward. Builds glute medius critical for knee alignment and ACL re-injury prevention during side-to-side football movements.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="phase-notes">
+            <h4>Notes — Phase 3</h4>
+            <ul>
+              <li>Graft revascularisation peak: weeks 8–12 — the graft is actually at its WEAKEST. Be conservative.</li>
+              <li>Begin straight-line jogging at week 12 ONLY if: no swelling after exercise, full ROM, single-leg squat 15 reps pain-free</li>
+              <li>Track limb symmetry index (LSI) — compare strength and single-leg squat depth between legs</li>
+              <li>At 49 kg: protein needs 147+ g/day to preserve muscle during this phase</li>
+              <li>Continue bike and pool work for cardiovascular conditioning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHASE 4 -->
+      <div class="phase-card" id="p4">
+        <div class="phase-header" onclick="togglePhase('p4')">
+          <div class="phase-badge">
+            <div class="phase-dot" style="color:var(--phase-4);background:var(--phase-4);"></div>
+            <div class="phase-title-wrap">
+              <div class="phase-num">Phase 04</div>
+              <div class="phase-name" style="color:var(--phase-4);">Power & Running Reintroduction</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-4);">
+            <div class="phase-duration">Week 12–20 (18 Aug – 20 Oct)</div>
+            <div class="phase-chevron">▾</div>
+          </div>
+        </div>
+        <div class="phase-body">
+          <div class="phase-goals">
+            <h4>Phase Goals</h4>
+            <div class="goals-grid">
+              <div class="goal-chip"><span class="chk">✓</span>Running symmetry >70% LSI</div>
+              <div class="goal-chip"><span class="chk">✓</span>Progressive running programme</div>
+              <div class="goal-chip"><span class="chk">✓</span>Hop tests >70% limb symmetry</div>
+              <div class="goal-chip"><span class="chk">✓</span>Change of direction basics</div>
+              <div class="goal-chip"><span class="chk">✓</span>No swelling post-activity</div>
+              <div class="goal-chip"><span class="chk">✓</span>Full hamstring curl strength</div>
+            </div>
+          </div>
+          <div class="exercises-section">
+            <h4>Exercises</h4>
+            <div class="exercises-grid">
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🏃</div><div class="placeholder-label">Return to Run</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Graded Running Programme</div>
+                  <div class="exercise-sets">Walk-Run → Full Run · 6 weeks</div>
+                  <div class="exercise-desc">Week 12: Walk 2 min / Jog 1 min × 10 repeats. Week 14: Walk 1 min / Run 2 min × 10. Week 16: Run 5 min / Walk 1 min × 5. Week 18: Continuous 20-min run. Progress only if no swelling or pain after each session. At 49 kg, running volume should build gradually.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">⬆️</div><div class="placeholder-label">Plyometrics</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Plyometric Progressions</div>
+                  <div class="exercise-sets">3 × 10 · 2×/week from wk 16</div>
+                  <div class="exercise-desc">Progression: Double-leg jumps → single-leg hops → lateral hops → bounding. Start with box jumps landing softly (double leg), progress to single-leg landing. Focus on quiet, controlled landings. Builds explosive power and prepares the knee for football-specific cutting movements.</div>
+                  <div class="exercise-warning">⚠️ Never rush plyometrics — jumping loads are 2–6× body weight</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🏃💨</div><div class="placeholder-label">Agility Ladder</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Agility Ladder Drills</div>
+                  <div class="exercise-sets">3 sets × 4 patterns · 3×/week</div>
+                  <div class="exercise-desc">Basic patterns: 1-in, 2-in, lateral shuffle, ickey shuffle. Start slow, focus on precision and foot placement. Progress to football-specific patterns: high knees, lateral scissors. Retrains the rapid foot patterns and neuromuscular coordination essential for a footballer.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🎯</div><div class="placeholder-label">Nordic Curls</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Nordic Hamstring Curls</div>
+                  <div class="exercise-sets">3 × 6–8 · 2×/week from wk 14</div>
+                  <div class="exercise-desc">Kneel on a mat, hook feet under something fixed. Keeping hips straight, slowly lower your upper body toward the floor using hamstring eccentric strength. Use hands to catch yourself. Nordic curls reduce hamstring re-injury risk by 50%+ and are essential for footballers. Start very gradually.</div>
+                  <div class="exercise-warning">⚠️ Commence only after full hamstring curl strength is established (wk 14+)</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">⚽</div><div class="placeholder-label">Ball Skills</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Football Ball Skills (Stationary)</div>
+                  <div class="exercise-sets">10–15 min · 3×/week from wk 14</div>
+                  <div class="exercise-desc">Two-foot passing against a wall, touch and control drills while stationary. Reintroduces the football and coordination patterns you need. Advances to light jogging with ball by week 16. Mentally and physically reconnects you to the game. Progress to dominant foot passing only initially.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🏔️</div><div class="placeholder-label">Trap Bar Deadlift</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Romanian Deadlift (RDL)</div>
+                  <div class="exercise-sets">4 × 10 · 2×/week</div>
+                  <div class="exercise-desc">Hold dumbbells in each hand, hinge at hips, lower weights down shins keeping back flat. Feel the hamstring stretch, drive through glutes to return. At 49 kg, start with 10 kg dumbbells progressing to 15–20 kg. Builds the posterior chain power critical for sprinting and landing.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="phase-notes">
+            <h4>Running Programme Notes</h4>
+            <ul>
+              <li>Only begin running if: no effusion after previous session, can single-leg squat 15 reps, passing LSI >70%</li>
+              <li>48-hour rule: no running two days in a row initially — recovery is as important as the session</li>
+              <li>After every session: ice 15 min, elevate, check for swelling</li>
+              <li>By week 20 you should be doing continuous 30-min runs and basic ball work</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHASE 5 -->
+      <div class="phase-card" id="p5">
+        <div class="phase-header" onclick="togglePhase('p5')">
+          <div class="phase-badge">
+            <div class="phase-dot" style="color:var(--phase-5);background:var(--phase-5);"></div>
+            <div class="phase-title-wrap">
+              <div class="phase-num">Phase 05</div>
+              <div class="phase-name" style="color:var(--phase-5);">Sport-Specific Training</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-4);">
+            <div class="phase-duration">Week 20–36 (20 Oct 2026 – 3 Feb 2027)</div>
+            <div class="phase-chevron">▾</div>
+          </div>
+        </div>
+        <div class="phase-body">
+          <div class="phase-goals">
+            <h4>Phase Goals</h4>
+            <div class="goals-grid">
+              <div class="goal-chip"><span class="chk">✓</span>LSI >90% all tests</div>
+              <div class="goal-chip"><span class="chk">✓</span>Sprint at full speed</div>
+              <div class="goal-chip"><span class="chk">✓</span>Change of direction at pace</div>
+              <div class="goal-chip"><span class="chk">✓</span>Football drills with contact</div>
+              <div class="goal-chip"><span class="chk">✓</span>Full training with team</div>
+              <div class="goal-chip"><span class="chk">✓</span>Psychological readiness</div>
+            </div>
+          </div>
+          <div class="exercises-section">
+            <h4>Football-Specific Exercises</h4>
+            <div class="exercises-grid">
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🔄</div><div class="placeholder-label">Change of Direction</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Change of Direction Drills</div>
+                  <div class="exercise-sets">4 sets · 3×/week</div>
+                  <div class="exercise-desc">T-drill, 5-10-5 shuttle, L-run at 50% speed progressing to 80%, then 100%. Start with pre-planned direction changes, then add reactive elements (respond to a signal/coach's call). Football is 60–70% directional changes — this is your most important football-specific training.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">⚡</div><div class="placeholder-label">Sprint Intervals</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Progressive Sprint Programme</div>
+                  <div class="exercise-sets">Week 20: 60% · Week 24: 80% · Week 28: 100%</div>
+                  <div class="exercise-desc">Linear sprints 20–40 m, gradually increasing intensity. Progress from jog → tempo run → submaximal sprint → maximal sprint over 8 weeks. At 49 kg you're lightweight and should regain speed well. Include deceleration training — controlled stops are when re-injury risk is highest.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">⚽🎯</div><div class="placeholder-label">Shooting & Crossing</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Shooting, Crossing & Set Pieces</div>
+                  <div class="exercise-sets">15–20 min · 4×/week</div>
+                  <div class="exercise-desc">Progressively introduce kicking: first instep passing, then driven passes, then shooting. Progress to crossing at pace, headers, and set piece movements. Kicking creates significant rotational load on the ACL — progress slowly. By week 28, shooting at full intensity should be comfortable.</div>
+                </div>
+              </div>
+              <div class="exercise-card">
+                <div class="exercise-img"><div class="placeholder"><div class="placeholder-icon">🤺</div><div class="placeholder-label">1v1 Duels</div></div></div>
+                <div class="exercise-content">
+                  <div class="exercise-name">Small-Sided Games & Contact</div>
+                  <div class="exercise-sets">Progressive from wk 28–32</div>
+                  <div class="exercise-desc">Begin with shadow play (no contact), then 2v2 with limited contact, then 5-a-side with full contact. The first contact session is psychologically the hardest part of recovery. This is normal — kinesiophobia (fear of re-injury) affects 70% of athletes and must be actively worked through.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="phase-notes">
+            <h4>Notes — Phase 5</h4>
+            <ul>
+              <li>Return to full training only when LSI >90% for quad, hamstring, and hop tests</li>
+              <li>Continue strength training 2×/week throughout — do not stop gym work when football resumes</li>
+              <li>Psychological readiness is as important as physical — use visualisation, speak to teammates</li>
+              <li>Keep wearing a prophylactic brace for training initially if it gives confidence</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- PHASE 6 -->
+      <div class="phase-card" id="p6">
+        <div class="phase-header" onclick="togglePhase('p6')">
+          <div class="phase-badge">
+            <div class="phase-dot" style="color:var(--phase-6);background:var(--phase-6);"></div>
+            <div class="phase-title-wrap">
+              <div class="phase-num">Phase 06</div>
+              <div class="phase-name" style="color:var(--phase-6);">Return to Competitive Football</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-4);">
+            <div class="phase-duration">Week 36–52 (3 Feb – 26 May 2027)</div>
+            <div class="phase-chevron">▾</div>
+          </div>
+        </div>
+        <div class="phase-body">
+          <div class="phase-goals">
+            <h4>Return to Competition Criteria</h4>
+            <div class="goals-grid">
+              <div class="goal-chip"><span class="chk">✓</span>Quad LSI ≥90%</div>
+              <div class="goal-chip"><span class="chk">✓</span>Hamstring LSI ≥90%</div>
+              <div class="goal-chip"><span class="chk">✓</span>Single-leg hop test ≥90%</div>
+              <div class="goal-chip"><span class="chk">✓</span>Triple hop ≥90%</div>
+              <div class="goal-chip"><span class="chk">✓</span>9 months post-surgery</div>
+              <div class="goal-chip"><span class="chk">✓</span>Surgeon/physio sign-off</div>
+              <div class="goal-chip"><span class="chk">✓</span>Psychologically ready</div>
+              <div class="goal-chip"><span class="chk">✓</span>Full training completed</div>
+            </div>
+          </div>
+          <div class="phase-notes" style="margin-top:var(--space-5);">
+            <h4>Return to Play Plan</h4>
+            <ul>
+              <li>Week 36–40: Full training with team, no competitive minutes</li>
+              <li>Week 40–44: Substitute appearances (20–30 min) in training matches</li>
+              <li>Week 44–48: Half-match appearances in competition</li>
+              <li>Week 48–52: Full 90-minute return to competitive football</li>
+              <li>Research shows 90%+ return-to-sport rate for professional footballers — you will get back</li>
+              <li>Maintain gym programme 2×/week permanently to protect the knee long-term</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<div class="divider"></div>
+
+<!-- MILESTONES TIMELINE -->
+<section id="milestones" style="background:var(--bg-surface);">
+  <div class="container">
+    <div class="section-label">Recovery Road Map</div>
+    <h2 class="section-title">Key <span class="gradient-text">Milestones</span></h2>
+    <p class="section-sub">Your monthly checkpoints from surgery to the pitch.</p>
+    <div class="milestones-grid">
+      <div class="milestone-card reveal"><div class="milestone-icon">🔪</div><div><div class="milestone-week">26 May 2026 ✓</div><div class="milestone-event">Surgery Day</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">🚶</div><div><div class="milestone-week">~9 Jun 2026</div><div class="milestone-event">First Steps (Touch-Down)</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">🚴</div><div><div class="milestone-week">~23 Jun 2026</div><div class="milestone-event">Stationary Bike Begins</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">🧎</div><div><div class="milestone-week">~23 Jun – 7 Jul</div><div class="milestone-event">Full Weight Bearing</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">🏊</div><div><div class="milestone-week">~7 Jul – 21 Jul</div><div class="milestone-event">Pool Running / Aqua Therapy</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">🦵</div><div><div class="milestone-week">~18 Aug 2026</div><div class="milestone-event">Hamstring Curls Begin</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">🏃</div><div><div class="milestone-week">~18 Aug – 1 Sep</div><div class="milestone-event">First Jog on Land</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">⚽</div><div><div class="milestone-week">~1 Sep – 15 Sep 2026</div><div class="milestone-event">Ball Work Begins</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">⚡</div><div><div class="milestone-week">~Sep – Oct 2026</div><div class="milestone-event">Plyometrics & Hops</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">🔄</div><div><div class="milestone-week">~Oct – Nov 2026</div><div class="milestone-event">Change of Direction</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">🤺</div><div><div class="milestone-week">~Dec 2026 – Jan 2027</div><div class="milestone-event">Contact Training</div></div></div>
+      <div class="milestone-card reveal"><div class="milestone-icon">🏆</div><div><div class="milestone-week">~Feb – May 2027</div><div class="milestone-event">Competitive Football Return</div></div></div>
+    </div>
+  </div>
+</section>
+<div class="divider"></div>
+
+<!-- DIET PLAN -->
+<section id="diet" class="diet-section">
+  <div class="container">
+    <div class="section-label">Nutrition Protocol</div>
+    <h2 class="section-title">Personalised <span class="gradient-text">Diet Plan</span></h2>
+    <p class="section-sub">Calibrated to your body — 49 kg, 170 cm, semi-pro footballer with heavy surgical healing demands. Your body is working overtime to heal. Feed it accordingly.</p>
+
+    <!-- MACRO TARGETS -->
+    <div class="macro-grid">
+      <div class="macro-card reveal">
+        <div class="macro-icon">🥩</div>
+        <div class="macro-name">Protein</div>
+        <div class="macro-amount" style="color:var(--accent);">147g</div>
+        <div class="macro-note">3g/kg body weight. Peak priority. Every meal must contain protein. Rebuilds graft, repairs muscle. Spread across 5–6 meals daily — NOT one large meal.</div>
+      </div>
+      <div class="macro-card reveal">
+        <div class="macro-icon">🌾</div>
+        <div class="macro-name">Carbohydrates</div>
+        <div class="macro-amount" style="color:var(--accent-2);">196g</div>
+        <div class="macro-note">4g/kg body weight. Complex carbs only (oats, rice, sweet potato). Fuels rehab sessions and spares protein for building tissue. Reduce slightly in early Phase 1 when activity is lowest.</div>
+      </div>
+      <div class="macro-card reveal">
+        <div class="macro-icon">🥑</div>
+        <div class="macro-name">Healthy Fats</div>
+        <div class="macro-amount" style="color:var(--phase-3);">65g</div>
+        <div class="macro-note">Prioritise Omega-3 fatty acids (fish, walnuts, flaxseed). Anti-inflammatory effect helps control post-surgical swelling and accelerates healing. Target ~2g EPA+DHA/day from food or supplements.</div>
+      </div>
+    </div>
+
+    <!-- DAILY CALORIE NOTE -->
+    <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:var(--space-5) var(--space-6);margin-bottom:var(--space-10);display:flex;gap:var(--space-4);align-items:center;">
+      <div style="font-size:1.5rem;">🔥</div>
+      <div>
+        <div style="font-family:var(--font-display);font-weight:700;margin-bottom:4px;">Daily Calorie Target: 2,000–2,200 kcal</div>
+        <div style="font-size:var(--text-sm);color:var(--text-secondary);">Despite reduced movement post-surgery, your body burns calories rapidly healing. Do NOT under-eat — it accelerates muscle loss and slows recovery. Injury-induced stress can increase protein requirements by up to 80% above normal.</div>
+      </div>
+    </div>
+
+    <!-- MEAL PLAN -->
+    <h3 style="font-family:var(--font-display);font-size:var(--text-2xl);margin-bottom:var(--space-6);">Daily Meal Schedule</h3>
+    <div class="meals-timeline">
+      <div class="meal-row reveal">
+        <div class="meal-time">07:00</div>
+        <div>
+          <div class="meal-name">Breakfast — The Foundation</div>
+          <div class="meal-desc">3-egg omelette with spinach + 70g oats with banana + 250ml whole milk</div>
+        </div>
+        <div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);">3 eggs, oats, spinach, banana, milk</div>
+          <div style="font-size:var(--text-xs);color:var(--text-muted);margin-top:4px;">~42g protein · ~60g carbs</div>
+        </div>
+        <div class="meal-cal">~540 kcal</div>
+      </div>
+      <div class="meal-row reveal">
+        <div class="meal-time">10:00</div>
+        <div>
+          <div class="meal-name">Morning Snack — Collagen Window</div>
+          <div class="meal-desc">Greek yoghurt 200g + mixed berries + 10g chia seeds + Vitamin C</div>
+        </div>
+        <div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);">Greek yoghurt, berries, chia seeds</div>
+          <div style="font-size:var(--text-xs);color:var(--text-muted);margin-top:4px;">~22g protein · ~30g carbs</div>
+        </div>
+        <div class="meal-cal">~280 kcal</div>
+      </div>
+      <div class="meal-row reveal">
+        <div class="meal-time">13:00</div>
+        <div>
+          <div class="meal-name">Lunch — Recovery Plate</div>
+          <div class="meal-desc">150g grilled chicken breast + 120g brown rice + roasted vegetables + olive oil</div>
+        </div>
+        <div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);">Chicken, brown rice, veg, olive oil</div>
+          <div style="font-size:var(--text-xs);color:var(--text-muted);margin-top:4px;">~48g protein · ~55g carbs</div>
+        </div>
+        <div class="meal-cal">~520 kcal</div>
+      </div>
+      <div class="meal-row reveal">
+        <div class="meal-time">16:00</div>
+        <div>
+          <div class="meal-name">Pre-Session Fuel</div>
+          <div class="meal-desc">Banana + 1 slice whole grain bread + 25g peanut butter + 300ml water</div>
+        </div>
+        <div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);">Banana, bread, peanut butter</div>
+          <div style="font-size:var(--text-xs);color:var(--text-muted);margin-top:4px;">~10g protein · ~40g carbs</div>
+        </div>
+        <div class="meal-cal">~260 kcal</div>
+      </div>
+      <div class="meal-row reveal">
+        <div class="meal-time">18:30</div>
+        <div>
+          <div class="meal-name">Post-Session — Anabolic Window</div>
+          <div class="meal-desc">Whey protein shake (30g protein) within 30 min + medium banana</div>
+        </div>
+        <div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);">Whey protein, banana, water</div>
+          <div style="font-size:var(--text-xs);color:var(--text-muted);margin-top:4px;">~35g protein · ~30g carbs</div>
+        </div>
+        <div class="meal-cal">~280 kcal</div>
+      </div>
+      <div class="meal-row reveal">
+        <div class="meal-time">20:00</div>
+        <div>
+          <div class="meal-name">Dinner — Anti-Inflammatory Focus</div>
+          <div class="meal-desc">200g salmon OR tuna steak + sweet potato + steamed broccoli + turmeric</div>
+        </div>
+        <div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);">Salmon, sweet potato, broccoli</div>
+          <div style="font-size:var(--text-xs);color:var(--text-muted);margin-top:4px;">~45g protein · ~35g carbs</div>
+        </div>
+        <div class="meal-cal">~480 kcal</div>
+      </div>
+      <div class="meal-row reveal">
+        <div class="meal-time">22:00</div>
+        <div>
+          <div class="meal-name">Pre-Bed — Overnight Repair</div>
+          <div class="meal-desc">200g cottage cheese OR casein protein shake + 10 almonds + warm turmeric milk</div>
+        </div>
+        <div>
+          <div style="font-size:var(--text-sm);color:var(--text-secondary);">Cottage cheese, almonds, milk</div>
+          <div style="font-size:var(--text-xs);color:var(--text-muted);margin-top:4px;">~30g protein · ~12g carbs</div>
+        </div>
+        <div class="meal-cal">~280 kcal</div>
+      </div>
+    </div>
+
+    <!-- SUPPLEMENTS -->
+    <h3 style="font-family:var(--font-display);font-size:var(--text-2xl);margin-top:var(--space-16);margin-bottom:var(--space-2);">Evidence-Based Supplements</h3>
+    <p style="color:var(--text-secondary);font-size:var(--text-sm);margin-bottom:var(--space-6);">Consult your doctor before starting any supplement. These are backed by sports medicine research for ACL/meniscus recovery.</p>
+    <div class="supplements-grid">
+      <div class="supp-card reveal">
+        <div class="supp-icon">💊</div>
+        <div class="supp-name">Vitamin C</div>
+        <div class="supp-dose">500–1000mg · Daily</div>
+        <div class="supp-why">Critical cofactor for collagen synthesis. Collagen is the structural protein that makes up ligaments and meniscus. Take before rehab sessions for maximum collagen turnover benefit.</div>
+      </div>
+      <div class="supp-card reveal">
+        <div class="supp-icon">🐟</div>
+        <div class="supp-name">Omega-3 (Fish Oil)</div>
+        <div class="supp-dose">2–4g EPA+DHA · Daily</div>
+        <div class="supp-why">Powerful anti-inflammatory. Reduces post-surgical swelling, supports muscle preservation, and aids ligament healing. Take with meals. Use high-quality pharmaceutical-grade fish oil.</div>
+      </div>
+      <div class="supp-card reveal">
+        <div class="supp-icon">💪</div>
+        <div class="supp-name">Creatine Monohydrate</div>
+        <div class="supp-dose">3–5g · Daily</div>
+        <div class="supp-why">Counteracts post-surgical muscle atrophy. Research shows creatine supplementation during ACL rehab reduces quad strength loss and maintains lean muscle mass. Safe for long-term use. Mix in your post-workout shake.</div>
+      </div>
+      <div class="supp-card reveal">
+        <div class="supp-icon">🦴</div>
+        <div class="supp-name">Vitamin D3 + K2</div>
+        <div class="supp-dose">2000–4000 IU D3 · Daily</div>
+        <div class="supp-why">Deficiency is common and linked to poor surgical outcomes and muscle weakness. Supports calcium absorption, bone health, and immune function. Cape Town sunshine helps but supplement in winter months.</div>
+      </div>
+      <div class="supp-card reveal">
+        <div class="supp-icon">🌿</div>
+        <div class="supp-name">Collagen Peptides</div>
+        <div class="supp-dose">15–20g · 30 min pre-rehab</div>
+        <div class="supp-why">Emerging research shows collagen + Vitamin C taken 30–60 min before rehab sessions significantly improves connective tissue repair. Specifically beneficial for ligament and meniscus healing in the first 6 months.</div>
+      </div>
+      <div class="supp-card reveal">
+        <div class="supp-icon">🔥</div>
+        <div class="supp-name">Turmeric / Curcumin</div>
+        <div class="supp-dose">500–1000mg curcumin · Daily</div>
+        <div class="supp-why">Natural anti-inflammatory. Less effective than NSAIDs but safe for long-term use without gastric side effects. Take with black pepper (piperine) for 20× better absorption. Add to cooking — turmeric milk before bed works well.</div>
+      </div>
+    </div>
+
+    <!-- FOODS TO EAT / AVOID -->
+    <h3 style="font-family:var(--font-display);font-size:var(--text-2xl);margin-top:var(--space-16);margin-bottom:var(--space-6);">Food Guide</h3>
+    <div class="foods-grid">
+      <div class="food-cat">
+        <div class="food-cat-title" style="color:var(--accent);">🐟 Lean Proteins</div>
+        <ul><li>Chicken breast</li><li>Salmon & tuna</li><li>Eggs (whole)</li><li>Greek yoghurt</li><li>Cottage cheese</li><li>Lentils & beans</li></ul>
+      </div>
+      <div class="food-cat">
+        <div class="food-cat-title" style="color:var(--accent-2);">🌾 Complex Carbs</div>
+        <ul><li>Oats</li><li>Brown rice</li><li>Sweet potato</li><li>Whole grain bread</li><li>Quinoa</li><li>Banana</li></ul>
+      </div>
+      <div class="food-cat">
+        <div class="food-cat-title" style="color:#a78bfa;">🥑 Anti-Inflammatory</div>
+        <ul><li>Salmon / sardines</li><li>Walnuts & almonds</li><li>Avocado</li><li>Olive oil</li><li>Turmeric & ginger</li><li>Flaxseeds</li></ul>
+      </div>
+      <div class="food-cat">
+        <div class="food-cat-title" style="color:#fb923c;">🍓 Collagen Support</div>
+        <ul><li>Berries (all types)</li><li>Citrus fruits</li><li>Bell peppers</li><li>Kiwi fruit</li><li>Bone broth</li><li>Mango</li></ul>
+      </div>
+      <div class="food-cat">
+        <div class="food-cat-title" style="color:var(--danger);">🚫 Avoid / Minimise</div>
+        <ul><li>Processed junk food</li><li>Sugary drinks & juice</li><li>Alcohol (severely limits recovery)</li><li>Trans fats / fried food</li><li>Excessive red meat</li><li>White bread / refined carbs</li></ul>
+      </div>
+      <div class="food-cat">
+        <div class="food-cat-title" style="color:#4ade80;">💧 Hydration</div>
+        <ul><li>3–4L water daily</li><li>Electrolytes post-exercise</li><li>Green tea (antioxidants)</li><li>Coconut water post-session</li><li>Milk (protein + calcium)</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="divider"></div>
+
+<!-- PRECAUTIONS -->
+<section id="precautions">
+  <div class="container">
+    <div class="section-label">Safety First</div>
+    <h2 class="section-title">Do's & <span class="gradient-text-warm">Don'ts</span></h2>
+    <p class="section-sub">The rules that protect your graft and meniscus repair. Violating these is the #1 cause of re-injury and failed recovery.</p>
+    <div class="precautions-grid">
+      <div class="prec-card danger">
+        <div class="prec-head"><span class="ico">🚫</span> NEVER DO — Graft & Repair Killers</div>
+        <ul class="prec-list no">
+          <li>No hamstring curls before 12 weeks (graft is your hamstring)</li>
+          <li>No forced knee flexion past 90° before week 5</li>
+          <li>No running before straight-line jog criteria are met (week 12+)</li>
+          <li>No cutting or pivoting before week 20</li>
+          <li>No full-contact training before week 28+</li>
+          <li>No competitive matches before 9 months (week 36+)</li>
+          <li>No skipping physio sessions — criterion-based, not time-based</li>
+          <li>No alcohol — it directly impairs collagen synthesis and healing</li>
+          <li>No open-chain knee extension machine (leg extension) for 12+ weeks</li>
+          <li>No squatting past 90° until cleared by physio</li>
+        </ul>
+      </div>
+      <div class="prec-card safe">
+        <div class="prec-head"><span class="ico">✅</span> ALWAYS DO — Recovery Accelerators</div>
+        <ul class="prec-list yes">
+          <li>Ice after EVERY exercise session for 15–20 min</li>
+          <li>Elevate the leg above heart level when resting</li>
+          <li>Check for swelling before each session — if swollen, rest that day</li>
+          <li>Wear brace locked in extension for all walking (weeks 0–4)</li>
+          <li>Sleep 8–9 hours — 70% of growth hormone releases during deep sleep</li>
+          <li>Take all medications on the prescribed schedule post-surgery</li>
+          <li>Attend every physio appointment and follow their instructions first</li>
+          <li>Monitor for warning signs: fever, hot/red knee, excessive drainage</li>
+          <li>Progress only when you meet criteria — not just when time passes</li>
+          <li>Keep a recovery journal — track pain, swelling, exercises completed</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="divider"></div>
+
+<!-- RETURN TO SPORT -->
+<section id="rts" style="background:var(--bg-surface);">
+  <div class="container">
+    <div class="section-label">The Finish Line</div>
+    <h2 class="section-title">Return to Sport <span class="gradient-text">Criteria</span></h2>
+    <p class="section-sub">Based on 2024 consensus guidelines for footballers. You need to pass ALL of these before competitive return — not just some.</p>
+    <div class="rts-grid">
+      <div class="rts-card reveal">
+        <div class="rts-icon">⏱️</div>
+        <div class="rts-title">Time-Based Criteria</div>
+        <ul class="rts-criteria">
+          <li>Minimum 9 months from surgery date</li>
+          <li>This puts your earliest target at ~March 2027</li>
+          <li>For ACL + meniscus repair — some protocols extend to 10–12 months</li>
+        </ul>
+      </div>
+      <div class="rts-card reveal">
+        <div class="rts-icon">💪</div>
+        <div class="rts-title">Strength Symmetry (LSI)</div>
+        <ul class="rts-criteria">
+          <li>Quad strength ≥90% compared to uninjured leg</li>
+          <li>Hamstring strength ≥90% (critical — graft donor site)</li>
+          <li>Hip abductor strength ≥90%</li>
+          <li>Measured by isokinetic dynamometer ideally</li>
+        </ul>
+      </div>
+      <div class="rts-card reveal">
+        <div class="rts-icon">🦘</div>
+        <div class="rts-title">Functional Hop Tests</div>
+        <ul class="rts-criteria">
+          <li>Single-leg hop for distance ≥90% LSI</li>
+          <li>Triple hop for distance ≥90% LSI</li>
+          <li>Crossover hop ≥90% LSI</li>
+          <li>6-metre timed hop ≥90% LSI</li>
+        </ul>
+      </div>
+      <div class="rts-card reveal">
+        <div class="rts-icon">🧠</div>
+        <div class="rts-title">Psychological Readiness</div>
+        <ul class="rts-criteria">
+          <li>ACL-RSI score ≥65 (psychological readiness scale)</li>
+          <li>No fear of contact or re-injury during drills</li>
+          <li>Confident in change of direction at full speed</li>
+          <li>Mental readiness is as predictive as physical</li>
+        </ul>
+      </div>
+      <div class="rts-card reveal">
+        <div class="rts-icon">⚽</div>
+        <div class="rts-title">Sport-Specific</div>
+        <ul class="rts-criteria">
+          <li>Full team training with no restrictions for 4+ weeks</li>
+          <li>Passed all football-specific drills at 100% intensity</li>
+          <li>Change of direction at match pace — pain-free</li>
+          <li>Completed at least one practice match</li>
+        </ul>
+      </div>
+      <div class="rts-card reveal">
+        <div class="rts-icon">🏥</div>
+        <div class="rts-title">Medical Clearance</div>
+        <ul class="rts-criteria">
+          <li>Surgeon sign-off at 9-month review</li>
+          <li>Physiotherapist confirms all criteria met</li>
+          <li>No joint effusion (swelling) present</li>
+          <li>Full pain-free ROM in both directions</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- MOTIVATIONAL CLOSE -->
+    <div style="margin-top:var(--space-16);background:var(--bg-card);border:1px solid var(--border-strong);border-radius:var(--radius-xl);padding:var(--space-12);text-align:center;position:relative;overflow:hidden;">
+      <div style="position:absolute;inset:0;background:radial-gradient(ellipse 60% 60% at 50% 50%, rgba(0,212,170,0.05) 0%, transparent 70%);pointer-events:none;"></div>
+      <div style="font-size:3rem;margin-bottom:var(--space-5);">⚽</div>
+      <h3 style="font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:var(--space-5);">The Pitch Will Be Waiting</h3>
+      <p style="color:var(--text-secondary);max-width:580px;margin:0 auto var(--space-6);line-height:1.8;font-size:var(--text-lg);">
+        Research shows <strong style="color:var(--accent);">90% of professional footballers</strong> return to competitive play after ACL + meniscus surgery. At 21, with a semi-professional foundation and the right programme, you're in the best position to make a full comeback. Every exercise, every meal, every rest day is a step closer.
+      </p>
+      <div style="display:inline-flex;align-items:center;gap:var(--space-3);background:var(--accent-muted);border:1px solid rgba(0,212,170,0.35);border-radius:100px;padding:10px 24px;">
+        <span style="color:var(--accent);font-family:var(--font-display);font-weight:700;">Target Return: Feb – May 2027</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p style="margin-bottom:var(--space-4);">
+    <strong>Abdullah Patel</strong> · ACL + Meniscus Repair Recovery Plan · Surgery Date: 26 May 2026
+  </p>
+  <p>
+    This plan is based on the EU-US Meniscus Rehabilitation 2024 Consensus, OSU Sports Medicine ACL Protocol (2023), Brigham & Women's Hamstring Autograft Protocol, and published research on footballer ACL recovery. It is a personalised educational guide — always follow your surgeon's and physiotherapist's instructions first. This is not a substitute for professional medical care.
+  </p>
+  <p style="margin-top:var(--space-4);">Built by Abdullah Patel · <a href="https://abdullahpatel.netlify.app" style="color:var(--accent);text-decoration:none;">abdullahpatel.netlify.app</a></p>
+</footer>
+
+<script>
+  // Countdown timer
+  (function() {
+    const surgery = new Date('2026-05-26');
+    const today = new Date();
+    const diff = Math.floor((today - surgery) / (1000 * 60 * 60 * 24));
+    document.getElementById('daysCount').textContent = diff > 0 ? diff : 15;
+  })();
+
+  // Phase toggle
+  function togglePhase(id) {
+    const card = document.getElementById(id);
+    card.classList.toggle('open');
+  }
+
+  // Mobile menu
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.07, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Nav scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.querySelector('nav');
+    if (window.scrollY > 60) {
+      nav.style.borderBottomColor = 'rgba(255,255,255,0.1)';
+    } else {
+      nav.style.borderBottomColor = '';
+    }
+  });
+</script>
+
+</body>
+</html>
